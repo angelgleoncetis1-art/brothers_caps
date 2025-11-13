@@ -1,0 +1,40 @@
+body{
+    background: linear-gradient(to right,rgb(247, 29, 29),rgb(0, 119, 255),rgb(0, 0, 255));
+}
+marquee{
+    background-color: black;
+    color:white;
+}
+
+h2{
+    color: black;
+    font-family:monospace;
+    font-weight: bold;
+    text-align: center;
+    font-size: 26px;
+}
+
+p{
+    color: aliceblue;
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: justify;
+    text-decoration: underline;
+}
+
+img{
+    width: 350px;
+    height: 350px;
+}
+
+.contenedor img{
+    position: relative;
+    margin-left: 500px;
+}
+
+.audio{
+    background-color: black;
+    width: 350px;
+    height: 350px;
+    border-radius: 25px;
+    border: dashed 3pox blue;
+}
